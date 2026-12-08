@@ -10,4 +10,4 @@ Bounty: https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-bru
 
 The entry program is main.py. It writes the entry text to /output/entry.txt. The entry is 136 characters, within the 1–280 character gate.
 
-How to run: python3 main.py writes the entry to /output/entry.txt.
+To run it: python3 main.py writes the entry to /output/entry.txt.
